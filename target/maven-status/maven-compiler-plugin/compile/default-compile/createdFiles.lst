@@ -1,0 +1,17 @@
+com\smartcampus\smartcampusapi\SensorResource.class
+com\smartcampus\smartcampusapi\DataStore.class
+com\smartcampus\smartcampusapi\LinkedResourceNotFoundException.class
+com\smartcampus\smartcampusapi\DiscoveryResource.class
+com\smartcampus\smartcampusapi\Sensor.class
+com\smartcampus\smartcampusapi\SensorUnavailableExceptionMapper.class
+com\smartcampus\smartcampusapi\SensorReading.class
+com\smartcampus\smartcampusapi\SensorUnavailableException.class
+com\smartcampus\smartcampusapi\GenericExceptionMapper.class
+com\smartcampus\smartcampusapi\RoomNotEmptyExceptionMapper.class
+com\smartcampus\smartcampusapi\RoomResource.class
+com\smartcampus\smartcampusapi\LinkedResourceNotFoundExceptionMapper.class
+com\smartcampus\smartcampusapi\RoomNotEmptyException.class
+com\smartcampus\smartcampusapi\Room.class
+com\smartcampus\smartcampusapi\LoggingFilter.class
+com\smartcampus\smartcampusapi\SensorReadingResource.class
+com\smartcampus\smartcampusapi\JAXRSConfiguration.class
